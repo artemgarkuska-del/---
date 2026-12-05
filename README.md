@@ -1,6 +1,6 @@
 
 Для запуска нужны: <br>
-import pyaudio
-import struct
-from threading import Thread
-import tkinter as tk
+import pyaudio <br>
+import struct <br>
+from threading import Thread <br>
+import tkinter as tk <br>
