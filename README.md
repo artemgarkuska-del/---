@@ -1,5 +1,5 @@
 
-Для запуска нужны: 
+Для запуска нужны: \n
 import pyaudio
 import struct
 from threading import Thread
